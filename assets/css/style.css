@@ -1,0 +1,880 @@
+/*cssdasar*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+
+ul {
+  list-style: none;
+}
+
+/* Styling untuk semua Judul Seksi (h2) */
+h2 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+/*STYLE UNTUK HEADER*/
+
+.main-header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgb(139, 139, 139);
+  z-index: 1000;
+  color: rgb(255, 255, 255);
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  align-items: center;
+}
+
+.main-nav a:hover {
+  color: #f39c12;
+}
+
+/*CSSLOGIN DI HEADER*/
+.login-btn a {
+  background-color: #f39c12;
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 5px;
+}
+.login-btn a:hover {
+  background-color: #e67e22;
+}
+/* HERO SECTION STYLING*/
+.hero-section {
+  /* Overlay gradient hitam transparan (0.7) untuk teks agar terbaca */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../img/wp1.png");
+  background-size: cover;
+  background-position: center;
+
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 100px;
+}
+
+.hero-content {
+  max-width: 900px;
+}
+
+.badge-new {
+  background-color: #e67e22;
+  color: white;
+  padding: 5px 15px;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero-content .tagline {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.cta-button {
+  background-color: #f39c12; /* Warna tombol utama UMKM */
+  color: white;
+  padding: 15px 40px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 50px;
+  text-transform: uppercase;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button:hover {
+  background-color: #e67e22;
+  transform: translateY(-3px);
+}
+/* CONTENT SECTIONS STYLING*/
+.content-section {
+  padding: 80px 50px;
+  text-align: center;
+}
+.about-section {
+  background-color: #000000;
+}
+.about-section p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 1.1rem;
+  color: #ffffff;
+}
+
+/* Kategori dan Fitur Grid Styling */
+.categories-section {
+  background-color: rgb(0, 0, 0);
+}
+.features-section {
+  background-color: #000000;
+}
+
+.category-grid,
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.category-item,
+.feature-item {
+  padding: 25px;
+  border-radius: 10px;
+  background-color: rgb(104, 104, 104);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.category-item i,
+.feature-item i {
+  font-size: 3em;
+  color: #f39c12; /* Ikon warna UMKM */
+  margin-bottom: 15px;
+}
+.category-item h3,
+.feature-item h3 {
+  margin-bottom: 10px;
+  color: #000000;
+}
+
+/* FOOTER CSS*/
+.main-footer {
+  background-color: #202020; /* Warna gelap */
+  color: #ecf0f1; /* Teks terang */
+  padding: 40px 50px 20px;
+  font-size: 0.9em;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  max-width: 900px; /* Diatur untuk 3 kolom */
+  margin: 0 auto 30px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.footer-col {
+  width: 30%;
+}
+.footer-col h3 {
+  color: #f39c12;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-col li {
+  margin-bottom: 10px;
+}
+.footer-col li i {
+  margin-right: 8px;
+  color: #4facfe; /* Ikon kontak warna biru */
+}
+.footer-col a {
+  color: #ecf0f1;
+}
+.footer-col a:hover {
+  color: #f39c12;
+}
+.social-icons a {
+  color: white;
+  font-size: 1.5em;
+  margin-right: 15px;
+  margin-top: 10px;
+  display: inline-block;
+}
+.social-icons a:hover {
+  color: #f39c12;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 10px;
+  color: rgba(255, 255, 255, 0.7);
+}
+/* DAFTAR UMKM CSS*/
+.umkm-main-content {
+  padding-top: 100px;
+  min-height: 80vh;
+}
+
+.umkm-list-section {
+  text-align: left;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 50px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.list-header h2 {
+  margin-bottom: 0;
+}
+
+/* Styling Tabel */
+.umkm-table-container {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  background-color: rgb(248, 246, 246);
+}
+
+table th,
+table td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+table th {
+  background-color: #f39c12;
+  color: white;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9em;
+}
+
+table tbody tr:hover {
+  background-color: #fffaf0;
+}
+
+/* Styling Tombol Aksi */
+.action-buttons a {
+  margin-right: 5px;
+  padding: 8px 12px;
+  border-radius: 5px;
+  font-size: 0.9em;
+  font-weight: 600;
+  display: inline-block;
+  text-align: center;
+  transition: background-color 0.2s;
+}
+
+/* Tombol Tambah UMKM  */
+.btn-primary {
+  background-color: #4facfe;
+  color: white;
+}
+.btn-primary:hover {
+  background-color: #007bff;
+}
+
+/* Tombol Lihat */
+.btn-view {
+  background-color: #2ecc71;
+  color: white;
+}
+.btn-view:hover {
+  background-color: #27ae60;
+}
+
+/* Tombol Hapus */
+.btn-delete {
+  background-color: #e74c3c;
+  color: white;
+}
+.btn-delete:hover {
+  background-color: #c0392b;
+}
+
+/* DAFTAR UMKM STYLING*/
+
+.umkm-main-content {
+  padding-top: 100px;
+  min-height: 80vh;
+  background-color: #f8f9fa;
+}
+
+.umkm-list-section {
+  text-align: left;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-top: 50px;
+  padding-bottom: 50px;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.list-header h2 {
+  margin-bottom: 0;
+  color: #ffffff;
+}
+
+/* 1. Grid Container */
+.umkm-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* 2. Styling Card */
+.umkm-card {
+  background: rgb(199, 199, 199);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-top: 5px solid #ffffff;
+  color: #333;
+}
+
+.umkm-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.umkm-card h3 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+  border-bottom: 1px dashed #eee;
+  padding-bottom: 10px;
+}
+
+.umkm-card p {
+  margin-bottom: 8px;
+  font-size: 0.95em;
+  color: #000000;
+}
+
+.umkm-card i {
+  color: #f39c12;
+  margin-right: 8px;
+}
+
+.card-category {
+  font-weight: bold;
+  color: #4facfe !important;
+  margin-bottom: 15px !important;
+}
+
+/* 3. Styling Tombol Aksi di Card */
+.card-actions {
+  margin-top: 20px;
+  padding-top: 15px;
+  border-top: 1px solid #f1f1f1;
+  display: flex;
+  gap: 10px;
+}
+
+.card-actions .btn-view,
+.card-actions .btn-delete {
+  flex-grow: 1;
+  padding: 10px 0;
+  border-radius: 5px;
+  font-size: 0.9em;
+  font-weight: 600;
+  text-align: center;
+  transition: opacity 0.2s;
+}
+
+/* Tombol Tambah UMKM (Di Header List) */
+.btn-primary {
+  background-color: #000000;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+}
+.btn-primary:hover {
+  background-color: #333333;
+}
+
+/* Tombol Lihat */
+.btn-view {
+  background-color: #000000; /* Hijau */
+  color: white;
+}
+.btn-view:hover {
+  background-color: #6d6d6d;
+}
+
+/* Tombol Hapus */
+.btn-delete {
+  background-color: #000000; /* Merah */
+  color: white;
+}
+.btn-delete:hover {
+  background-color: #5e5e5e;
+}
+/* FORM STYLING (tambah_umkm.php)         */
+
+.form-section {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+  background-color: rgb(0, 0, 0);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.05);
+}
+
+.umkm-form .form-group {
+  margin-bottom: 20px;
+}
+
+.umkm-form label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #ffffff;
+}
+
+.umkm-form input[type="text"],
+.umkm-form select,
+.umkm-form textarea {
+  color: #333333;
+  width: 100%;
+  padding: 10px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.umkm-form textarea {
+  resize: vertical;
+}
+
+.umkm-form button[type="submit"],
+.umkm-form .btn {
+  padding: 10px 20px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+/* Styling Pesan Status */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-weight: 600;
+}
+.alert.success {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+.alert.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.no-data-msg {
+  text-align: center;
+  color: #777;
+  padding: 40px;
+  border: 1px dashed #ddd;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+/* --- Styling Gambar di Card (BARU) --- */
+.umkm-img-container {
+  height: 200px;
+  overflow: hidden;
+  margin: -25px -25px 15px; /* Mengisi penuh bagian atas card */
+  border-radius: 10px 10px 0 0;
+}
+
+.umkm-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* Menjamin gambar terpotong rapi tanpa distorsi */
+}
+
+/* --- Styling Link Sosial Media (BARU) --- */
+.umkm-links {
+  margin-bottom: 15px;
+}
+
+.umkm-links a {
+  font-size: 1.5em;
+  margin-right: 15px;
+  transition: transform 0.2s;
+  display: inline-block;
+}
+
+.umkm-links a:hover {
+  transform: scale(1.1);
+}
+
+.link-ig {
+  color: #e4405f; /* Warna Instagram */
+}
+.link-shopee {
+  color: #ee4d2d; /* Warna Shopee */
+}
+/*ABOUT.PHP CSS*/
+.about-page-section {
+  text-align: center;
+}
+.about-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.about-page-section .centered-title {
+  margin-bottom: 10px;
+}
+.about-page-section .tagline {
+  font-size: 1.2rem;
+  color: #4facfe;
+  margin-bottom: 50px;
+  font-style: italic;
+}
+
+.about-grid {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+.about-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  flex: 1;
+  text-align: left;
+  border-left: 5px solid #f39c12;
+  color: #333;
+}
+.about-card h3 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+.about-card i {
+  color: #f39c12;
+  margin-right: 8px;
+}
+
+.detail-info {
+  text-align: left;
+  background-color: #e9f5ff;
+  padding: 30px;
+  border-radius: 10px;
+  color: #333;
+}
+.detail-info h3 {
+  border-bottom: 2px solid #4facfe;
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  color: #4facfe;
+}
+.detail-info ul {
+  padding-left: 0;
+}
+.detail-info li {
+  margin-bottom: 10px;
+  font-size: 1.05em;
+}
+
+/* TEAM.PHP CSS*/
+.team-page-section .tagline {
+  font-size: 1.1rem;
+  color: #dfdfdf;
+  margin-bottom: 40px;
+}
+
+.team-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.team-member-card {
+  background: rgb(206, 206, 206);
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.member-photo {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  background-size: cover;
+  background-position: center;
+  border: 4px solid #020202;
+  box-shadow: 0 0 0 4px #e9ecef;
+}
+
+.team-member-card h3 {
+  margin-bottom: 5px;
+  color: #2c3e50;
+  font-size: 1.3em;
+}
+
+.member-title {
+  color: #f39c12;
+  font-weight: 600;
+  margin-bottom: 15px;
+  border-bottom: 1px dashed #eee;
+  padding-bottom: 10px;
+  font-size: 0.9em;
+}
+
+.member-desc {
+  font-size: 0.9em;
+  color: #666;
+}
+/* UMKM DETAIL PAGE CSS*/
+.umkm-main-content {
+  /* ... properti lain di sini ... */
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("../img/wp1.png");
+  background-size: cover;
+  background-position: center;
+}
+.umkm-detail-section {
+  padding-top: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+.detail-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.detail-header h2 {
+  margin: 0;
+  font-size: 2rem;
+  color: #fdfeff;
+}
+/* Summary Card */
+.umkm-summary-card {
+  background-color: #ffffff7e;
+  border: 1px solid #cceeff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+.umkm-summary-card p {
+  margin-bottom: 5px;
+}
+.umkm-summary-card strong {
+  color: #ffffff;
+}
+
+/* Form Container */
+.add-product-toggle {
+  text-align: right;
+  margin-bottom: 15px;
+}
+.form-container {
+  background-color: #000000;
+  padding: 25px;
+  border: 1px solid #ffffff;
+  border-radius: 8px;
+  margin-bottom: 40px;
+  color: white;
+}
+.form-container h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  border-bottom: 1px dashed #ffffff;
+  padding-bottom: 10px;
+}
+
+/* Product Card Grid */
+.product-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: rgb(0, 0, 0);
+  border: 1px solid #f1f1f1;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s;
+}
+
+.product-card:hover {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-img-container {
+  height: 180px;
+  overflow: hidden;
+}
+.product-img-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-card h4 {
+  padding: 10px 15px 5px;
+  font-size: 1.1em;
+  color: #ffffff;
+}
+
+.product-price {
+  padding: 0 15px 10px;
+  font-weight: bold;
+  color: #f39c12;
+}
+
+.product-actions {
+  padding: 10px 15px;
+  border-top: 1px solid #eee;
+  text-align: right;
+}
+.btn-sm {
+  padding: 5px 10px !important;
+  font-size: 0.8em !important;
+}
+/* LOGIN & REGISTER PAGE CSS*/
+.login-register-section {
+  max-width: 450px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.login-register-section h2 {
+  margin-bottom: 25px;
+  color: #333;
+  font-size: 1.8em;
+}
+
+.auth-form .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.auth-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #555;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.auth-form input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.auth-form .btn-primary {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  font-size: 1.1em;
+}
+
+/* Pesan Status (Alert) */
+.alert {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: left;
+  border: 1px solid transparent;
+}
+
+.alert.success {
+  background-color: #d4edda;
+  color: #155724;
+  border-color: #c3e6cb;
+}
+
+.alert.error {
+  background-color: #f8d7da;
+  color: #721c24;
+  border-color: #f5c6cb;
+}
+
+/* Teks Bantuan */
+.mt-20 {
+  margin-top: 20px;
+  font-size: 0.9em;
+}
